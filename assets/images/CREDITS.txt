@@ -1,0 +1,17 @@
+Authentic SPPU Photographs sourced from Wikimedia Commons (Creative Commons)
+===========================================================================
+
+hero-campus.jpg | File:University main building.jpg | Author: Atulswaroop | License: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AUniversity_main_building.jpg
+about-library.jpg | File:Pune university Jayakar Library.jpg | Author: AnubhavSinha | License: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3APune_university_Jayakar_Library.jpg
+faculty-science.jpg | File:Department of Physics, SPPU.jpg | Author: DesiBoy101 | License: CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3ADepartment_of_Physics%2C_SPPU.jpg
+faculty-commerce.jpg | File:Building in Potdar Sankul, SPPU.jpg | Author: DesiBoy101 | License: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ABuilding_in_Potdar_Sankul%2C_SPPU.jpg
+faculty-humanities.jpg | File:Centre for performing arts.JPG | Author: Trishna datta | License: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3ACentre_for_performing_arts.JPG
+faculty-interdisciplinary.jpg | File:Institute of Bioinformatics & Biotechnology (IBB), Savitribai Phule Pune University.jpg | Author: DesiBoy101 | License: CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3AInstitute_of_Bioinformatics_%26_Biotechnology_%28IBB%29%2C_Savitribai_Phule_Pune_University.jpg
+campus-life.jpg | File:Pune University Campus.JPG | Author: Shalini31786 | License: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3APune_University_Campus.JPG
+alt-hero.jpg | File:Savitribai Phule University Main Building.jpg | Author: Komal Sambhudas | License: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ASavitribai_Phule_University_Main_Building.jpg
+alt-millennium.jpg | File:Millennium Gate, SPPU.jpg | Author: DesiBoy101 | License: CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3AMillennium_Gate%2C_SPPU.jpg
+
+dept-chemistry.jpg | File:Department of Chemistry, SPPU.jpg | Author: DesiBoy101 | License: CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3ADepartment_of_Chemistry%2C_SPPU.jpg
+dept-botany.jpg | File:Department of Botany, SPPU.jpg | Author: DesiBoy101 | License: CC BY 4.0 | https://commons.wikimedia.org/wiki/File%3ADepartment_of_Botany%2C_SPPU.jpg
+campus-main-2.jpg | File:Pune University 2a.jpg | Author: Rangan Datta Wiki | License: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3APune_University_2a.jpg
+campus-lawn.jpg | File:SAVITRIBAI PHULE PUNE UNIVERSITY.jpg | Author: Hrushigaikwad11296 | License: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ASAVITRIBAI_PHULE_PUNE_UNIVERSITY.jpg

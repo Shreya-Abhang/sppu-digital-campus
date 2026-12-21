@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & credentials (never commit secrets)
+.env
+.env.*
+*.pem
+*.key
+
+# Node / temporary / build artifacts
+node_modules/
+dist/
+*.log
+.vercel/

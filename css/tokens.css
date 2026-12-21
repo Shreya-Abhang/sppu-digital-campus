@@ -1,0 +1,140 @@
+/* ==========================================================================
+   SPPU Digital Campus — Luxury Academic Design Tokens (Light & Dark Mode)
+   Independent student-developed educational portal (Not official SPPU site)
+   ========================================================================== */
+
+:root {
+  /* Brand Palette: Deep Navy */
+  --navy-950: #06101d;
+  --navy-900: #0b192c;
+  --navy-850: #0f223b;
+  --navy-800: #132c4c;
+  --navy-700: #1d3e68;
+  --navy-600: #2b5282;
+  --navy-100: #e8eef5;
+  --navy-50: #f2f5f9;
+
+  /* Brand Palette: Muted Antique Gold */
+  --gold-600: #9a7636;
+  --gold-500: #b89146;
+  --gold-400: #c5a059;
+  --gold-300: #d8bc82;
+  --gold-200: #ead9b4;
+  --gold-50: #fbf7ee;
+
+  /* Brand Palette: Subtle Academic Cyan */
+  --cyan-700: #136f80;
+  --cyan-600: #1b8a9e;
+  --cyan-500: #269fb4;
+  --cyan-400: #51bdd0;
+  --cyan-100: #d9f0f4;
+  --cyan-50: #eef7f9;
+
+  /* Neutrals & Surfaces (Light Mode Defaults) */
+  --white: #ffffff;
+  --page-bg: #ffffff;
+  --card-bg: #ffffff;
+  --surface: #f8f9fb;
+  --surface-alt: #f2f4f8;
+  --surface-elevated: #ffffff;
+  --header-bg: rgba(255, 255, 255, 0.88);
+  --header-scrolled-bg: rgba(11, 25, 44, 0.94);
+
+  --border-subtle: rgba(11, 25, 44, 0.08);
+  --border-medium: rgba(11, 25, 44, 0.14);
+  --border-gold: rgba(197, 160, 89, 0.38);
+
+  /* Typography Colors */
+  --text-primary: #0f1b2d;
+  --text-secondary: #435166;
+  --text-muted: #66758c;
+  --text-heading: #0b192c;
+  --text-on-dark: #f4f6fa;
+  --text-on-dark-muted: rgba(244, 246, 250, 0.78);
+
+  /* Status Colors */
+  --status-verified-bg: #eef7f2;
+  --status-verified-fg: #1b5e3c;
+  --status-verified-border: rgba(27, 94, 60, 0.22);
+  --status-demo-bg: #fbf7ee;
+  --status-demo-fg: #856221;
+  --status-demo-border: rgba(184, 145, 70, 0.36);
+
+  /* Typography Scale */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-pad: clamp(1.15rem, 3vw, 2.25rem);
+  --section-py: clamp(4rem, 6.5vw, 6.25rem);
+  --header-height: 74px;
+  --ribbon-height: 36px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 25, 44, 0.04);
+  --shadow-sm: 0 4px 12px rgba(11, 25, 44, 0.05);
+  --shadow-md: 0 10px 30px rgba(11, 25, 44, 0.08);
+  --shadow-lg: 0 22px 54px rgba(11, 25, 44, 0.14);
+  --shadow-gold: 0 12px 28px rgba(184, 145, 70, 0.24);
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms var(--ease-luxury);
+  --t-med: 320ms var(--ease-luxury);
+  --t-slow: 600ms var(--ease-luxury);
+
+  /* Layers */
+  --z-base: 1;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+/* ==========================================================================
+   Dark Mode Design Tokens
+   ========================================================================== */
+[data-theme="dark"] {
+  --page-bg: #071220;
+  --card-bg: #0e1e33;
+  --surface: #0b182a;
+  --surface-alt: #13253e;
+  --surface-elevated: #10223a;
+  --header-bg: rgba(7, 18, 32, 0.88);
+  --header-scrolled-bg: rgba(6, 15, 27, 0.96);
+
+  --navy-50: #13253e;
+  --navy-100: #1a3252;
+  --gold-50: rgba(197, 160, 89, 0.12);
+  --cyan-50: rgba(38, 159, 180, 0.14);
+
+  --border-subtle: rgba(216, 188, 130, 0.14);
+  --border-medium: rgba(244, 246, 250, 0.18);
+  --border-gold: rgba(216, 188, 130, 0.36);
+
+  --text-primary: #eef2f7;
+  --text-secondary: #bcc8d8;
+  --text-muted: #8ea0b8;
+  --text-heading: #f8fafc;
+
+  --status-verified-bg: rgba(27, 94, 60, 0.25);
+  --status-verified-fg: #7de2ab;
+  --status-verified-border: rgba(125, 226, 171, 0.28);
+  --status-demo-bg: rgba(184, 145, 70, 0.18);
+  --status-demo-fg: #ebd094;
+  --status-demo-border: rgba(216, 188, 130, 0.34);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.44);
+  --shadow-lg: 0 24px 58px rgba(0, 0, 0, 0.56);
+}

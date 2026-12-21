@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPPU Digital Campus — Modern University Information &amp; Student Resource Portal</title>
+  <meta
+    name="description"
+    content="SPPU Digital Campus is an independent, student-developed educational information portal inspired by Savitribai Phule Pune University (SPPU), Pune, Maharashtra. Not the official university website."
+  >
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sppu_theme_v1');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Luxury Academic Fonts (graceful system fallbacks included) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Institutional Disclaimer Ribbon -->
+  <div class="disclaimer-ribbon" role="region" aria-label="Independent project disclaimer">
+    <div class="container disclaimer-ribbon-inner">
+      <p class="ribbon-text">
+        <span class="ribbon-icon" data-icon="shield" data-size="14"></span>
+        <span>
+          <strong>Independent Educational Project:</strong> Inspired by Savitribai Phule Pune University (SPPU).
+          Not affiliated with, endorsed by, or operated by SPPU.
+        </span>
+      </p>
+      <a class="ribbon-link" href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">
+        Official Site: unipune.ac.in
+        <span data-icon="externalLink" data-size="13"></span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Luxury Glass Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="SPPU Digital Campus Home">
+        <span class="brand-crest" data-icon="crest" data-size="21"></span>
+        <span class="brand-text">
+          <span class="brand-name">SPPU DIGITAL CAMPUS</span>
+          <span class="brand-sub">Student Resource Portal</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#faculties" class="nav-link">Faculties</a>
+        <a href="#announcements" class="nav-link">Notices</a>
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#calendar" class="nav-link">Calendar</a>
+        <a href="#campus-life" class="nav-link">Gallery</a>
+        <a href="#campus-explorer" class="nav-link">Explorer</a>
+        <a href="#dashboard" class="nav-link">Dashboard</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-action-btn"
+          id="open-search-btn"
+          aria-label="Global search (Ctrl+K)"
+        >
+          <span data-icon="search" data-size="15"></span>
+          <span class="search-label-text">Search</span>
+          <span class="kbd-hint">Ctrl K</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-action-btn"
+          id="theme-toggle-btn"
+          aria-label="Toggle dark or light mode"
+          title="Toggle Dark / Light Mode"
+        >
+          <span id="theme-toggle-icon" data-icon="moon" data-size="15"></span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-action-btn"
+          id="open-saved-btn"
+          aria-label="View saved bookmarks and event reminders"
+          title="Saved Bookmarks"
+        >
+          <span data-icon="bookmark" data-size="15"></span>
+          <span class="saved-badge" id="saved-count-badge" hidden>0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="open-mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span data-icon="menu" data-size="19"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =================================================================
+         1. HOME PAGE — CINEMATIC HERO SECTION
+         ================================================================= -->
+    <section class="hero" id="home" aria-label="Welcome to SPPU Digital Campus">
+      <div class="hero-media">
+        <img
+          src="assets/images/campus-main-2.jpg"
+          alt="Historic Indo-Gothic Main Building of Savitribai Phule Pune University against a clear blue sky"
+          class="hero-img"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-accent"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div>
+          <p class="hero-kicker">
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            Independent Portal &middot; Inspired by SPPU, Pune
+          </p>
+
+          <h1 class="hero-title">
+            Explore Knowledge.<br>
+            <em>Discover Opportunities.</em><br>
+            Shape Your Future.
+          </h1>
+
+          <p class="hero-description">
+            A modern, student-developed university information and resource portal inspired by
+            Savitribai Phule Pune University&rsquo;s 1949 legacy, four academic faculties,
+            and verdant 411-acre Ganeshkhind campus in Pune, Maharashtra.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#faculties" class="btn btn-gold">
+              Explore Academics
+              <span data-icon="arrowRight" data-size="16"></span>
+            </a>
+            <a href="#campus-explorer" class="btn btn-glass">
+              Explore Campus
+              <span data-icon="compass" data-size="16"></span>
+            </a>
+            <a href="#prospectus" class="btn btn-glass">
+              <span data-icon="printer" data-size="16"></span>
+              Digital Prospectus
+            </a>
+          </div>
+
+          <div class="hero-meta-note">
+            <span class="hero-meta-item">
+              <span data-icon="mapPin" data-size="14"></span>
+              Ganeshkhind, Pune &middot; Maharashtra
+            </span>
+            <span class="hero-meta-item">
+              <span data-icon="award" data-size="14"></span>
+              AI-Powered Web Design Challenge 2026&ndash;27
+            </span>
+          </div>
+        </div>
+
+        <aside class="hero-brief-card" aria-label="Quick portal highlights">
+          <div class="hero-brief-head">
+            <span class="hero-brief-label">At a Glance &middot; Live Preview</span>
+            <span class="badge badge-gold">Portal Brief</span>
+          </div>
+          <div class="hero-brief-list" id="hero-brief-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Verified Statistics Band -->
+    <section class="stats-band" aria-label="Verified University Figures">
+      <div class="container">
+        <div class="stats-card reveal">
+          <div class="stats-grid" id="stats-grid"></div>
+          <div class="stats-footnote">
+            <span>
+              <span class="badge badge-verified">Verified Public Facts</span>
+              &nbsp;Based on Poona University Act (1948), historical records, and public SPPU summaries.
+            </span>
+            <span>
+              Sample notices, events, calendar &amp; schematic map pins are labelled as
+              <strong>Illustrative Demo Data</strong>.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         2. ABOUT SPPU
+         ================================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media-stack reveal">
+            <div class="about-photo-frame">
+              <img
+                src="assets/images/about-library.jpg"
+                alt="Jayakar Library building facade at Savitribai Phule Pune University"
+                loading="lazy"
+              >
+              <div class="about-photo-caption">
+                <span>Jayakar Library, Ganeshkhind Campus</span>
+                <span class="badge badge-verified">Wikimedia CC</span>
+              </div>
+            </div>
+            <div class="about-heritage-card">
+              <div class="heritage-year">Est. 1949</div>
+              <p class="heritage-caption">
+                Founded on 10 February 1949 under the Poona University Act (1948), with
+                Dr.&nbsp;M.&nbsp;R.&nbsp;Jayakar as its first Vice-Chancellor.
+              </p>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>About SPPU</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Institutional Heritage</span>
+            <h2 class="section-title">About Savitribai Phule Pune University</h2>
+
+            <div class="about-prose">
+              <p>
+                <strong>Savitribai Phule Pune University (SPPU)</strong> &mdash; formerly the
+                <em>University of Poona</em> and <em>University of Pune</em> &mdash; is one of
+                India&rsquo;s prominent state universities. Founded on <strong>10 February 1949</strong>,
+                it was renamed in 2014 to honour <strong>Savitribai Phule</strong>, the pioneering
+                19th-century social reformer and champion of education.
+              </p>
+              <p>
+                Located in the Ganeshkhind area of Pune across a lush
+                <strong>411-acre campus</strong>, its iconic Main Building was constructed in
+                <strong>1864</strong> as the Governor House &mdash; the seasonal monsoon retreat
+                of the Governor of Bombay.
+              </p>
+              <p>
+                SPPU houses over <strong>46 academic departments</strong> across four broad
+                faculties and coordinates hundreds of affiliated colleges and recognized research
+                institutes across <strong>Pune, Ahilyanagar (Ahmednagar), and Nashik</strong> districts.
+              </p>
+            </div>
+
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <div class="pillar-icon" data-icon="graduationCap" data-size="18"></div>
+                <h3 class="pillar-title">Academic Excellence</h3>
+                <p class="pillar-text">Multidisciplinary teaching across sciences, commerce, humanities, and emerging disciplines.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon" data-icon="microscope" data-size="18"></div>
+                <h3 class="pillar-title">Research &amp; Innovation</h3>
+                <p class="pillar-text">Campus research centres and institutes advancing pure and applied scholarship.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon" data-icon="trees" data-size="18"></div>
+                <h3 class="pillar-title">411-Acre Heritage Campus</h3>
+                <p class="pillar-text">Indo-Gothic stone architecture set within tree-lined avenues and serene lawns.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon" data-icon="bookOpen" data-size="18"></div>
+                <h3 class="pillar-title">Jayakar Library</h3>
+                <p class="pillar-text">Renowned collection of multilingual books, journals, and rare historical manuscripts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="vm-grid reveal">
+          <article class="vm-card">
+            <div class="vm-card-header">
+              <h3 class="vm-title">Vision</h3>
+              <span class="badge badge-verified">Official Themes</span>
+            </div>
+            <ul class="vm-list">
+              <li><span data-icon="checkCircle" data-size="16"></span><span>Become a vibrant Knowledge Centre and Centre of Excellence in teaching, research, and extension.</span></li>
+              <li><span data-icon="checkCircle" data-size="16"></span><span>Conserve, create, advance, and disseminate value-based, high-quality knowledge.</span></li>
+              <li><span data-icon="checkCircle" data-size="16"></span><span>Develop technologically equipped thought leaders through social and regional inclusion.</span></li>
+              <li><span data-icon="checkCircle" data-size="16"></span><span>Scale global linkages with international learners and collaborative institutions.</span></li>
+            </ul>
+          </article>
+
+          <article class="vm-card mission">
+            <div class="vm-card-header">
+              <h3 class="vm-title">Mission</h3>
+              <span class="badge badge-verified">Public Statement</span>
+            </div>
+            <p class="vm-body">
+              &ldquo;The mission of the Savitribai Phule Pune University is to be a global, socially
+              conscious Centre of Excellence in the conservation, creation, advancement and
+              dissemination of knowledge, equipped to take up challenges of the enormous change
+              taking place all around and committed to empower its faculty and students to contribute
+              meaningfully to economic, technological, social development and to the progress of the
+              nation.&rdquo;
+            </p>
+          </article>
+        </div>
+
+        <div class="timeline reveal" id="history-timeline"></div>
+
+        <div class="disclaimer-box reveal" role="note" aria-label="Independent project disclaimer">
+          <div class="disclaimer-box-icon" data-icon="info" data-size="20"></div>
+          <div>
+            <h3>Important Disclaimer &mdash; Independent Student Educational Project</h3>
+            <p>
+              <strong>SPPU Digital Campus</strong> is an independent, student-developed educational
+              portal created for the <em>AI-Powered Web Design and Prompt Engineering Challenge
+              2026&ndash;27</em>. It is <strong>NOT</strong> the official Savitribai Phule Pune
+              University website and is not operated, managed, approved, or endorsed by SPPU.
+              Always verify official information at
+              <a href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">www.unipune.ac.in</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         3. FACULTIES & DEPARTMENTS
+         ================================================================= -->
+    <section class="section section-surface" id="faculties">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Faculties &amp; Departments</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Academic Architecture</span>
+            <h2 class="section-title">Faculties &amp; Departments</h2>
+            <p class="section-subtitle">
+              Under the Maharashtra Public Universities Act, SPPU organizes its teaching and research
+              departments across four broad faculties. Click any card to search its representative units.
+            </p>
+          </div>
+          <span class="badge badge-verified reveal">Public Faculty Structure</span>
+        </div>
+
+        <div class="faculties-grid" id="faculties-grid"></div>
+      </div>
+    </section>
+
+    <!-- Prestige Academic Highlights Band -->
+    <section class="section section-navy" aria-label="Academic Highlights">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Scholarly Distinction</span>
+          <h2 class="section-title">Pillars of the Academic Community</h2>
+          <p class="section-subtitle">
+            Connecting heritage scholarship, modern research ecosystems, and an expansive collegiate
+            network across Pune, Ahilyanagar, and Nashik districts.
+          </p>
+        </div>
+        <div class="highlights-grid" id="highlights-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         4. ADMISSIONS & ACADEMICS
+         ================================================================= -->
+    <section class="section" id="admissions">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Admissions &amp; Academics</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Academic Pathways</span>
+            <h2 class="section-title">Admissions &amp; Academics Overview</h2>
+            <p class="section-subtitle">
+              Structured overview of undergraduate, postgraduate, and doctoral pathways. No dates,
+              fees, or cutoffs are invented &mdash; consult official portals for authoritative requirements.
+            </p>
+          </div>
+          <span class="badge badge-verified reveal">No Invented Dates / Fees</span>
+        </div>
+
+        <div class="admissions-panel reveal">
+          <div class="filter-tabs" id="admissions-tabs" role="tablist" aria-label="Academic level tabs"></div>
+          <div id="admissions-content" style="margin-top:1.25rem;"></div>
+          <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;justify-content:space-between;">
+            <span style="font-size:0.8rem;color:var(--text-muted);">Official eligibility rules, intake, fees &amp; deadlines are published exclusively by SPPU.</span>
+            <a href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm">
+              Visit Official SPPU Admissions Portal
+              <span data-icon="externalLink" data-size="14"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         5. SMART NOTICE BOARD (SAMPLE / DEMO)
+         ================================================================= -->
+    <section class="section section-surface" id="announcements">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Smart Notice Board</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Campus Bulletins</span>
+            <h2 class="section-title">Smart Notice Board</h2>
+            <p class="section-subtitle">
+              Filter by Examinations, Admissions, Circulars, Events, or General. Search live,
+              inspect full briefs, and bookmark notices locally via <code>localStorage</code>.
+            </p>
+          </div>
+          <span class="badge badge-demo reveal">Sample / Demo Notices</span>
+        </div>
+
+        <div class="demo-banner reveal">
+          <span data-icon="info" data-size="17"></span>
+          <span>
+            <strong>Demonstration Content Notice:</strong> All entries on this notice board are
+            <em>sample placeholders</em> built to showcase search, category filters, and bookmarking.
+            Check official circulars at
+            <a href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">unipune.ac.in</a>.
+          </span>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-tabs" id="notice-filters" role="tablist" aria-label="Filter notices"></div>
+          <div class="inline-search">
+            <span data-icon="search" data-size="15"></span>
+            <input type="search" id="notice-search" placeholder="Search notices..." aria-label="Search notices">
+          </div>
+        </div>
+
+        <div class="announcements-grid" id="announcements-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         6. EVENTS & WORKSHOPS (WITH FRONTEND DEMO REGISTRATION)
+         ================================================================= -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Events &amp; Workshops</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">University Calendar</span>
+            <h2 class="section-title">Events &amp; Workshops</h2>
+            <p class="section-subtitle">
+              Seminars, technical workshops, student competitions, cultural festivals, research events,
+              and guest lectures &mdash; complete with interactive frontend-only demo registration.
+            </p>
+          </div>
+          <span class="badge badge-demo reveal">Illustrative Schedule</span>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-tabs" id="event-filters" role="tablist" aria-label="Filter events"></div>
+        </div>
+
+        <div class="events-grid" id="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         7. INTERACTIVE ACADEMIC CALENDAR
+         ================================================================= -->
+    <section class="section section-surface" id="calendar">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Academic Calendar</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Interactive Planner</span>
+            <h2 class="section-title">Academic Calendar</h2>
+            <p class="section-subtitle">
+              Navigate between months and click highlighted dates to inspect sample events alongside
+              SPPU&rsquo;s verified Foundation Day (10 February 1949).
+            </p>
+          </div>
+          <span class="badge badge-demo reveal">Illustrative / Sample Dates</span>
+        </div>
+
+        <div class="calendar-layout reveal">
+          <div class="calendar-shell">
+            <div class="calendar-nav">
+              <button type="button" class="calendar-nav-btn" id="cal-prev-btn" aria-label="Previous month">
+                <span data-icon="chevronLeft" data-size="18"></span>
+              </button>
+              <h3 class="calendar-month-title" id="cal-month-label">January 2027</h3>
+              <button type="button" class="calendar-nav-btn" id="cal-next-btn" aria-label="Next month">
+                <span data-icon="chevronRight" data-size="18"></span>
+              </button>
+            </div>
+            <div class="calendar-weekdays">
+              <span class="calendar-weekday">Sun</span>
+              <span class="calendar-weekday">Mon</span>
+              <span class="calendar-weekday">Tue</span>
+              <span class="calendar-weekday">Wed</span>
+              <span class="calendar-weekday">Thu</span>
+              <span class="calendar-weekday">Fri</span>
+              <span class="calendar-weekday">Sat</span>
+            </div>
+            <div class="calendar-days" id="calendar-days"></div>
+          </div>
+
+          <aside class="calendar-sidebar" aria-live="polite">
+            <span class="badge badge-demo" style="margin-bottom:0.65rem;">Selected Date Preview</span>
+            <h3 id="cal-selected-date">Month Highlights</h3>
+            <p style="font-size:0.83rem;color:var(--text-muted);" id="cal-selected-sub">
+              Click any date with a gold dot to inspect scheduled items.
+            </p>
+            <div id="cal-selected-events"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         8. UNIVERSITY FACILITIES
+         ================================================================= -->
+    <section class="section" id="facilities">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <span class="eyebrow">Campus Infrastructure</span>
+            <h2 class="section-title">University Facilities</h2>
+            <p class="section-subtitle">
+              Libraries, laboratories, research centres, performing arts venues, gardens, and student
+              support &mdash; illustrated using authentic, credited SPPU photographs.
+            </p>
+          </div>
+          <span class="badge badge-verified reveal">Credited SPPU Photos</span>
+        </div>
+
+        <div class="facilities-grid" id="facilities-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         9. PREMIUM PHOTO GALLERY (FILTERABLE + LIGHTBOX NEXT/PREV)
+         ================================================================= -->
+    <section class="section section-surface" id="campus-life">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Photo Gallery</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Visual Heritage</span>
+            <h2 class="section-title">Premium Photo Gallery</h2>
+            <p class="section-subtitle">
+              100% authentic Creative Commons photographs of Savitribai Phule Pune University sourced
+              from Wikimedia Commons. Filter by category and click any frame to launch the lightbox
+              with next/previous &amp; arrow-key navigation.
+            </p>
+          </div>
+          <span class="badge badge-verified reveal">13 Authentic SPPU Photos</span>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-tabs" id="gallery-filters" role="tablist" aria-label="Filter gallery photos"></div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         10. INTERACTIVE CAMPUS EXPLORER
+         ================================================================= -->
+    <section class="section" id="campus-explorer">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Campus Explorer</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Spatial Preview</span>
+            <h2 class="section-title">Interactive Campus Explorer</h2>
+            <p class="section-subtitle">
+              Click any pin or quick-select button below to explore key landmarks inspired by the
+              411-acre Ganeshkhind campus.
+            </p>
+          </div>
+          <span class="badge badge-demo reveal">Illustrative Schematic Layout</span>
+        </div>
+
+        <div class="explorer-grid reveal">
+          <div class="explorer-map" id="explorer-map" role="region" aria-label="Interactive illustrative campus map">
+            <span class="explorer-map-label">Illustrative Schematic &mdash; Not an Official GIS Map</span>
+            <svg class="explorer-map-svg" viewBox="0 0 800 550" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M40 120 Q280 90 420 240 T760 290" stroke="#c5a059" stroke-width="2" fill="none" stroke-dasharray="6 8"/>
+              <path d="M120 460 Q310 310 420 240 T660 110" stroke="#51bdd0" stroke-width="1.8" fill="none" stroke-dasharray="5 7"/>
+              <circle cx="400" cy="242" r="115" stroke="rgba(216,188,130,0.45)" stroke-width="1.2" fill="rgba(197,160,89,0.06)"/>
+              <circle cx="400" cy="242" r="210" stroke="rgba(81,189,208,0.28)" stroke-width="1" fill="none"/>
+            </svg>
+            <div id="explorer-pins"></div>
+          </div>
+
+          <div>
+            <div class="explorer-card" id="explorer-detail"></div>
+            <div class="explorer-pills" id="explorer-pills"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         11. DIGITAL UNIVERSITY PROSPECTUS (PRINT / SAVE AS PDF)
+         ================================================================= -->
+    <section class="section section-surface" id="prospectus">
+      <div class="container">
+        <div class="section-header-row no-print">
+          <div class="section-header reveal">
+            <span class="eyebrow">Downloadable Brochure</span>
+            <h2 class="section-title">Digital University Prospectus</h2>
+            <p class="section-subtitle">
+              A concise, print-formatted brochure summarizing university heritage, vision, faculties,
+              facilities, and official resources. Save cleanly as PDF via your browser&rsquo;s print dialog.
+            </p>
+          </div>
+          <button type="button" class="btn btn-gold no-print reveal" id="print-prospectus-btn">
+            <span data-icon="printer" data-size="16"></span>
+            Print / Save as PDF
+          </button>
+        </div>
+
+        <article class="prospectus-sheet reveal">
+          <div class="prospectus-cover">
+            <div>
+              <span class="badge badge-gold">Digital Brochure &middot; 2026&ndash;27</span>
+              <h3>SPPU Digital Campus</h3>
+              <p style="font-size:0.92rem;color:rgba(244,246,250,0.82);">
+                Independent Educational Information &amp; Student Resource Portal inspired by Savitribai Phule Pune University
+              </p>
+            </div>
+            <div style="text-align:right;font-size:0.82rem;color:rgba(244,246,250,0.8);">
+              <strong>Ganeshkhind Road, Pune &ndash; 411007</strong><br>
+              Official Site: www.unipune.ac.in
+            </div>
+          </div>
+
+          <div class="prospectus-body">
+            <div class="prospectus-block">
+              <h4>Heritage &amp; Overview</h4>
+              <p>
+                Founded on 10 February 1949 under the Poona University Act (1948), Savitribai Phule
+                Pune University spans 411 acres in Ganeshkhind, Pune. Its iconic Main Building dates
+                to 1864 (former Governor House). Renamed in 2014 to honour Savitribai Phule.
+              </p>
+            </div>
+            <div class="prospectus-block">
+              <h4>Vision Summary</h4>
+              <p>
+                To be a vibrant Knowledge Centre and Centre of Excellence in teaching, research, and
+                extension; cultivating value-based, socially inclusive leaders with strong global
+                academic linkages.
+              </p>
+            </div>
+            <div class="prospectus-block">
+              <h4>Four Academic Faculties</h4>
+              <ul>
+                <li>&bull; Science and Technology</li>
+                <li>&bull; Commerce and Management</li>
+                <li>&bull; Humanities</li>
+                <li>&bull; Interdisciplinary Studies</li>
+              </ul>
+            </div>
+            <div class="prospectus-block">
+              <h4>Key Campus Facilities</h4>
+              <ul>
+                <li>&bull; Jayakar Central Library</li>
+                <li>&bull; Science &amp; Research Laboratories</li>
+                <li>&bull; IBB &amp; Interdisciplinary Centres</li>
+                <li>&bull; Lalit Kala Kendra &amp; Cultural Spaces</li>
+                <li>&bull; Heritage Gardens &amp; Sports Zone</li>
+              </ul>
+            </div>
+            <div class="prospectus-block">
+              <h4>Admissions &amp; Courses</h4>
+              <p>
+                Covers UG (via affiliated colleges across Pune, Ahilyanagar &amp; Nashik), PG
+                (campus departments &amp; centres), Ph.D. research, and diploma tracks. Official
+                eligibility, dates, and fees are published solely on www.unipune.ac.in.
+              </p>
+            </div>
+            <div class="prospectus-block">
+              <h4>Official Resources</h4>
+              <ul>
+                <li>&bull; Official Portal: www.unipune.ac.in</li>
+                <li>&bull; Campus Address: Ganeshkhind, Pune 411007</li>
+                <li>&bull; Independent student concept (2026&ndash;27)</li>
+                <li>&bull; Not affiliated with or endorsed by SPPU</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="prospectus-foot">
+            <span>SPPU Digital Campus &mdash; AI-Powered Web Design Challenge 2026&ndash;27</span>
+            <span>Disclaimer: Independent student educational brochure; NOT an official SPPU publication.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         12. STUDENT CORNER
+         ================================================================= -->
+    <section class="section" id="resources">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Student Corner</span>
+          <h2 class="section-title">Syllabi, Exams, Study Materials &amp; Support</h2>
+          <p class="section-subtitle">
+            Centralized guidance connecting students to authentic official resources on
+            www.unipune.ac.in along with this portal&rsquo;s interactive demo tools.
+          </p>
+        </div>
+        <div class="resources-grid" id="resources-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         13. STUDENT DASHBOARD (FRONTEND DEMO — NO REAL ACCOUNTS)
+         ================================================================= -->
+    <section class="section section-surface" id="dashboard">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header reveal">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#home">Home</a> <span>/</span> <span>Student Dashboard</span>
+            </nav>
+            <span class="eyebrow" style="display:flex;">Personal Workspace Demo</span>
+            <h2 class="section-title">Student Dashboard Preview</h2>
+            <p class="section-subtitle">
+              A live frontend-only workspace summarizing your bookmarked notices, demo event
+              registrations, quick resources, and upcoming calendar entries stored in your browser.
+            </p>
+          </div>
+          <span class="badge badge-demo reveal">Local Browser Storage Only</span>
+        </div>
+
+        <div class="dashboard-stats reveal" id="dashboard-stats"></div>
+        <div class="dashboard-grid reveal" id="dashboard-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         14. CONTACT & SUPPORT (VALIDATION + CHARACTER COUNTER)
+         ================================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="#home">Home</a> <span>/</span> <span>Contact &amp; Support</span>
+          </nav>
+          <span class="eyebrow" style="display:flex;">Connect &amp; Reference</span>
+          <h2 class="section-title">Contact &amp; Support</h2>
+          <p class="section-subtitle">
+            Public university campus reference paired with a frontend-only demonstration inquiry form
+            featuring live validation and character counting. No messages are sent to a server.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="info-panel reveal">
+            <div class="info-card">
+              <div class="info-card-icon" data-icon="mapPin" data-size="19"></div>
+              <div>
+                <h3>University Campus Address (Verified Public Reference)</h3>
+                <p>
+                  Savitribai Phule Pune University<br>
+                  Ganeshkhind Road, Pune &ndash; 411007, Maharashtra, India
+                </p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon" data-icon="globe" data-size="19"></div>
+              <div>
+                <h3>Official University Portal</h3>
+                <p>
+                  Verify admissions, exams, contact directories, and circulars directly on
+                  <a href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">www.unipune.ac.in</a>.
+                </p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon" data-icon="award" data-size="19"></div>
+              <div>
+                <h3>Competition Context</h3>
+                <p>
+                  Independent student project for the <strong>AI-Powered Web Design &amp; Prompt
+                  Engineering Challenge 2026&ndash;27</strong> (Smart Campus Portal).
+                </p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon" data-icon="shield" data-size="19"></div>
+              <div>
+                <h3>Frontend-Only Privacy Guarantee</h3>
+                <p>
+                  No backend, database, or external transmission is used. Messages entered here are
+                  validated strictly inside your browser for demonstration only.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card reveal reveal-delay-1">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:0.25rem;">
+              <h3>Demo Feedback &amp; Inquiry</h3>
+              <span class="badge badge-demo">Frontend Only</span>
+            </div>
+            <p class="form-card-sub">
+              Messages are NOT transmitted or stored on any server.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-name">Full Name</label>
+                  <input type="text" id="inq-name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="inq-email">Email Address</label>
+                  <input type="email" id="inq-email" name="email" placeholder="you@example.edu" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-topic">Topic</label>
+                  <select id="inq-topic" name="topic">
+                    <option value="General Portal Feedback">General Portal Feedback</option>
+                    <option value="Academic Information Query">Academic Information Query (Demo)</option>
+                    <option value="Faculty Directory Suggestion">Faculty Directory Suggestion</option>
+                    <option value="Challenge Project Review">Challenge Project Review</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="inq-role">Visitor Type</label>
+                  <select id="inq-role" name="role">
+                    <option value="Prospective Student">Prospective Student</option>
+                    <option value="Current Student">Current Student</option>
+                    <option value="Faculty / Educator">Faculty / Educator</option>
+                    <option value="Challenge Judge / Reviewer">Challenge Judge / Reviewer</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label-row">
+                  <label for="inq-message">Message</label>
+                  <span class="char-counter" id="msg-char-counter">0 / 400</span>
+                </div>
+                <textarea
+                  id="inq-message"
+                  name="message"
+                  rows="4"
+                  maxlength="400"
+                  placeholder="Share portal feedback or test client-side validation..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-navy" style="width:100%;">
+                Validate Demo Submission
+                <span data-icon="arrowRight" data-size="16"></span>
+              </button>
+
+              <div id="form-feedback" class="form-feedback" hidden role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       16. FOOTER
+       ================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand" aria-label="SPPU Digital Campus Home">
+            <span class="brand-crest" data-icon="crest" data-size="21" style="background:rgba(197,160,89,0.16);color:#D8BC82;"></span>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#ffffff;">SPPU DIGITAL CAMPUS</span>
+              <span class="brand-sub" style="color:#D8BC82;">Modern University Portal Concept</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            A Modern University Information &amp; Student Resource Portal inspired by Savitribai Phule
+            Pune University, Ganeshkhind Road, Pune &ndash; 411007, Maharashtra.
+          </p>
+          <span class="footer-challenge-pill">
+            <span data-icon="award" data-size="14"></span>
+            AI-Powered Web Design Challenge 2026&ndash;27
+          </span>
+        </div>
+
+        <div class="footer-col">
+          <h4>Portal Sections</h4>
+          <ul>
+            <li><a href="#about">About SPPU</a></li>
+            <li><a href="#faculties">Faculties &amp; Departments</a></li>
+            <li><a href="#admissions">Admissions &amp; Academics</a></li>
+            <li><a href="#facilities">University Facilities</a></li>
+            <li><a href="#campus-life">Photo Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Student Tools</h4>
+          <ul>
+            <li><a href="#announcements">Smart Notice Board</a></li>
+            <li><a href="#events">Events &amp; Workshops</a></li>
+            <li><a href="#calendar">Academic Calendar</a></li>
+            <li><a href="#campus-explorer">Campus Explorer</a></li>
+            <li><a href="#prospectus">Digital Prospectus</a></li>
+            <li><a href="#dashboard">Student Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Verified Links</h4>
+          <ul>
+            <li>
+              <a href="https://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">
+                www.unipune.ac.in <span data-icon="externalLink" data-size="13"></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/Category:Savitribai_Phule_Pune_University" target="_blank" rel="noopener noreferrer">
+                Wikimedia Photo Credits <span data-icon="externalLink" data-size="13"></span>
+              </a>
+            </li>
+            <li><a href="404.html">Custom 404 Preview</a></li>
+            <li><a href="#contact">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer" role="note" aria-label="Footer Disclaimer">
+        <p>
+          <strong>Disclaimer:</strong> This is an <strong>independent, student-developed educational
+          project</strong> created for the AI-Powered Web Design and Prompt Engineering Challenge
+          2026&ndash;27. It is <strong>NOT</strong> the official Savitribai Phule Pune University
+          website and is not operated, managed, approved, or endorsed by SPPU. Notice board items,
+          event registrations, calendar dates, dashboard metrics, and campus explorer coordinates are
+          illustrative frontend demonstration features. All campus photographs are authentic
+          Creative Commons images from Wikimedia Commons credited in <code>assets/images/CREDITS.txt</code>.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;27 SPPU Digital Campus &middot; Independent Educational Project</span>
+        <span>HTML5 &middot; CSS3 &middot; Modular ES6 JavaScript &middot; Vercel Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- General Detail / Registration / Lightbox Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel" id="detail-modal-panel">
+      <button type="button" class="modal-close" id="detail-modal-close" aria-label="Close modal">
+        <span data-icon="x" data-size="18"></span>
+      </button>
+      <div id="detail-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Search SPPU Digital Campus">
+    <div class="modal-panel narrow">
+      <div class="search-palette-input-wrap">
+        <span data-icon="search" data-size="19"></span>
+        <input
+          type="search"
+          id="global-search-input"
+          placeholder="Search sections, faculties, departments, notices, events, facilities..."
+          aria-label="Global portal search"
+          autocomplete="off"
+        >
+        <button type="button" class="modal-close light" style="position:static;width:32px;height:32px;" id="search-modal-close" aria-label="Close search">
+          <span data-icon="x" data-size="16"></span>
+        </button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- Saved Bookmarks Drawer -->
+  <div class="drawer-backdrop" id="saved-backdrop"></div>
+  <aside class="drawer-panel" id="saved-drawer" aria-label="Saved bookmarks and event registrations" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Saved &amp; Registered</h3>
+      <button type="button" class="modal-close" style="position:static;width:34px;height:34px;" id="close-saved-btn" aria-label="Close saved drawer">
+        <span data-icon="x" data-size="17"></span>
+      </button>
+    </div>
+    <div class="drawer-body" id="saved-drawer-body"></div>
+  </aside>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-backdrop"></div>
+  <aside class="drawer-panel" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Portal Menu</h3>
+      <button type="button" class="modal-close" style="position:static;width:34px;height:34px;" id="close-mobile-btn" aria-label="Close navigation menu">
+        <span data-icon="x" data-size="17"></span>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <nav class="mobile-nav-list">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About SPPU</a>
+        <a href="#faculties" class="mobile-nav-link">Faculties &amp; Departments</a>
+        <a href="#admissions" class="mobile-nav-link">Admissions &amp; Academics</a>
+        <a href="#announcements" class="mobile-nav-link">Smart Notice Board</a>
+        <a href="#events" class="mobile-nav-link">Events &amp; Workshops</a>
+        <a href="#calendar" class="mobile-nav-link">Academic Calendar</a>
+        <a href="#facilities" class="mobile-nav-link">University Facilities</a>
+        <a href="#campus-life" class="mobile-nav-link">Photo Gallery</a>
+        <a href="#campus-explorer" class="mobile-nav-link">Campus Explorer</a>
+        <a href="#prospectus" class="mobile-nav-link">Digital Prospectus</a>
+        <a href="#resources" class="mobile-nav-link">Student Corner</a>
+        <a href="#dashboard" class="mobile-nav-link">Student Dashboard</a>
+        <a href="#contact" class="mobile-nav-link">Contact &amp; Support</a>
+      </nav>
+    </div>
+  </aside>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <span data-icon="arrowUp" data-size="18"></span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/icons.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
