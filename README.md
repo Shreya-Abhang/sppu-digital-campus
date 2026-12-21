@@ -9,9 +9,9 @@
 
 ## Live Deployment
 
-- **Vercel Live URL:** `https://sppu-digital-campus.vercel.app/'
+- **Vercel Live URL:** `https://sppu-digital-campus.vercel.app'
 
-- **GitHub Repository:** `https://github.com/YOUR-USERNAME/sppu-digital-campus` *(update after pushing)*
+- **GitHub Repository:** `https://github.com/Shreya-Abhang/sppu-digital-campus` 
 
 ---
 
